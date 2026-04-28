@@ -69,6 +69,6 @@ project2_job_scraper_ai/
 - **Market researchers** — track hiring trends over time
 
 ## 👤 Author
-**Your Name** — Python & AI Developer
-- GitHub: github.com/yourname
-- LinkedIn: linkedin.com/in/yourname
+**Kamal Hasan** — Python & AI Developer
+- GitHub: github.com/kmlhsn
+- LinkedIn: linkedin.com/in/kmlhsn
